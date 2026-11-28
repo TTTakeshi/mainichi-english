@@ -15,7 +15,7 @@
 body { margin: 0; min-width: 320px; background: #f5f7f2; }
 button { font: inherit; color: inherit; }
 button:focus-visible, a:focus-visible { outline: 3px solid #83c9aa; outline-offset: 3px; }
-.app-shell { width: min(100%, 520px); min-height: 100dvh; margin: auto; background: #f9faf7; position: relative; padding-bottom: calc(86px + env(safe-area-inset-bottom)); }
+.app-shell { width: min(100%, 520px); min-height: 100dvh; margin: auto; background: #f9faf7; position: relative; }
 .topbar { height: 66px; padding: 0 22px; display: flex; align-items: center; justify-content: space-between; }
 .brand { display: flex; align-items: center; gap: 9px; color: #263a31; text-decoration: none; font-weight: 800; font-size: 15px; letter-spacing: -.3px; }
 .brand-mark { width: 29px; height: 29px; display: grid; place-items: center; background: #2f8567; color: #fff; border-radius: 9px; font-size: 18px; font-family: Georgia, serif; font-style: italic; }
@@ -95,7 +95,7 @@ main { padding: 6px 20px 24px; }
 .record-hero { display: flex; gap: 13px; align-items: center; background: #e8f2e9; border-radius: 15px; padding: 16px; margin: 6px 0 13px; }.record-hero > span { font-size: 26px; }.record-hero div { display: grid; gap: 5px; }.record-hero strong { font-size: 12px; }.record-hero small { color: #77877e; font-size: 10px; }
 .record-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }.record-card { background: #fff; border: 1px solid #edf0ea; border-radius: 14px; padding: 13px 5px; display: grid; justify-items: center; gap: 5px; }.record-card span { font-size: 17px; }.record-card strong { color: #347d62; font-size: 19px; }.record-card small { color: #849189; font-size: 9px; }
 .completed-panel { background: #fff; border: 1px solid #edf0ea; border-radius: 15px; padding: 16px; margin-top: 14px; }.completed-panel h2 { font-size: 13px; margin: 0 0 12px; }.record-lesson { display: flex; align-items: center; gap: 8px; padding: 9px 0; border-top: 1px solid #f0f2ee; font-size: 10px; }.record-lesson:first-of-type { border: 0; }.record-lesson span:first-child { color: #4a906e; width: 17px; }.record-lesson small { margin-left: auto; color: #929e96; }.privacy-note { color: #9aa59f; font-size: 9px; text-align: center; margin-top: 16px; }
-.bottom-nav { position: fixed; z-index: 5; bottom: 0; left: 50%; transform: translateX(-50%); width: min(100%, 520px); height: calc(68px + env(safe-area-inset-bottom)); padding: 8px 10px calc(7px + env(safe-area-inset-bottom)); display: grid; grid-template-columns: repeat(5, 1fr); background: #fff; border-top: 1px solid #edf0ea; }
+.bottom-nav { position: relative; z-index: 5; width: 100%; height: calc(68px + env(safe-area-inset-bottom)); padding: 8px 10px calc(7px + env(safe-area-inset-bottom)); display: grid; grid-template-columns: repeat(5, 1fr); background: #fff; border-top: 1px solid #edf0ea; }
 .nav-item { border: 0; background: none; display: grid; justify-items: center; align-content: center; gap: 2px; color: #9aa59e; cursor: pointer; }.nav-item span { font-family: Arial, sans-serif; font-size: 22px; line-height: 1; }.nav-item small { font-size: 9px; }.nav-item.active { color: #2f8062; }.nav-item.active span { font-weight: 700; }
 .practice-notice { padding: 11px 13px; margin: 0 0 14px; border-radius: 12px; background: #fff9eb; color: #75633f; font-size: 10px; line-height: 1.7; }
 .practice-notice strong { display: block; margin-top: 5px; }
@@ -115,6 +115,6 @@ main { padding: 6px 20px 24px; }
 .writing-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 4px 0 12px; }
 .scene-art { white-space: pre-line; text-align: center; font-size: 26px; letter-spacing: 3px; line-height: 1.5; margin-top: 8px; }
 @media (min-width: 600px) {
-  body { padding: 18px 0; }.app-shell { min-height: calc(100dvh - 36px); border-radius: 26px; overflow: hidden; box-shadow: 0 12px 50px #263e2c12; }.bottom-nav { bottom: 18px; border-radius: 0 0 26px 26px; }
+  body { padding: 18px 0; }.app-shell { min-height: calc(100dvh - 36px); border-radius: 26px; overflow: hidden; box-shadow: 0 12px 50px #263e2c12; }.bottom-nav { border-radius: 0 0 26px 26px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; } }
