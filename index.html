@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f5f7f2" />
+    <meta name="description" content="英検3級合格を目指し、文法・熟語と4技能を練習できる英語学習アプリ。" />
+    <link rel="manifest" href="./assets/manifest.json" />
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="./src/styles.css" />
+    <title>まいにちEnglish</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="まいにちEnglish ホーム">
+          <span class="brand-mark">E</span>
+          <span>まいにち<span class="brand-en">English</span></span>
+        </a>
+        <button class="streak-pill" id="streak-pill" aria-label="連続学習日数">
+          <span aria-hidden="true">🔥</span><span id="streak-count">0</span>日
+        </button>
+      </header>
+
+      <main id="app-main" tabindex="-1">
+        <section class="view active" id="home-view" aria-labelledby="welcome-title">
+          <div class="welcome-card">
+            <div class="welcome-copy">
+              <p class="eyebrow">YOUR ENGLISH JOURNEY</p>
+              <h1 id="welcome-title">英語を、もう一度。<br /><span>ここから一緒に。</span></h1>
+              <p class="welcome-description">英検3級合格を目指して、1日10分。<br />自分のペースで大丈夫です。</p>
+            </div>
+            <div class="welcome-art" aria-hidden="true">
+              <div class="sun"></div><div class="book book-back"></div><div class="book book-front">ABC</div>
+              <span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✦</span>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <div><p class="eyebrow">TODAY'S PLAN</p><h2>今日の学習</h2></div>
+            <span class="time-chip">約10分</span>
+          </div>
+          <button class="daily-card" id="continue-learning">
+            <span class="daily-icon" aria-hidden="true">✏️</span>
+            <span class="daily-copy"><strong id="daily-title">Lesson 1　be動詞</strong><small id="daily-subtitle">基本の「〜です」を学ぼう</small></span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </button>
+
+          <div class="section-heading compact-heading">
+            <div><p class="eyebrow">START HERE</p><h2>学習メニュー</h2></div>
+          </div>
+          <div class="menu-grid">
+            <button class="menu-card" data-go="learn-view">
+              <span class="menu-icon lavender" aria-hidden="true">📖</span>
+              <strong>文法レッスン</strong><small>英検3級の文法まで</small>
+              <span class="menu-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="menu-card" data-go="words-view">
+              <span class="menu-icon peach" aria-hidden="true">🗂️</span>
+              <strong>単語カード</strong><small>英検3級レベルの125語</small>
+              <span class="menu-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="menu-card" data-go="practice-view">
+              <span class="menu-icon lavender" aria-hidden="true">🎯</span>
+              <strong>試験対策</strong><small>熟語・4技能を練習</small>
+              <span class="menu-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <div class="progress-preview">
+            <div class="progress-preview-top">
+              <div><p class="eyebrow">YOUR PROGRESS</p><h2>学習の記録</h2></div>
+              <button class="text-button" data-go="progress-view">すべて見る →</button>
+            </div>
+            <div class="progress-stats">
+              <div><strong id="home-completed">0</strong><span>レッスン完了</span></div>
+              <div><strong id="home-words">0</strong><span>覚えた単語</span></div>
+              <div><strong id="home-days">0</strong><span>連続学習日</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="learn-view" aria-labelledby="learn-title">
+          <div class="page-heading">
+            <p class="eyebrow">LESSONS</p><h1 id="learn-title">文法レッスン</h1>
+            <p>英検3級合格に向けた中学英語を学びましょう。</p>
+          </div>
+          <div class="level-banner"><span>🌱</span><div><strong>英検3級レベル・中学英語</strong><small>基礎から応用まで21レッスン</small></div></div>
+          <div class="lesson-list" id="lesson-list"></div>
+        </section>
+
+        <section class="view" id="lesson-view" aria-labelledby="lesson-title">
+          <button class="back-button" data-back="learn-view">← レッスン一覧</button>
+          <div id="lesson-content"></div>
+        </section>
+
+        <section class="view" id="practice-view" aria-labelledby="practice-title">
+          <div class="page-heading">
+            <p class="eyebrow">EIKEN GRADE 3</p><h1 id="practice-title">英検3級 試験対策</h1>
+            <p>熟語と、読む・聞く・書く・話す練習をしましょう。</p>
+          </div>
+          <div class="practice-notice">回答や下書きは端末内に保存します。読み上げはブラウザー機能を使い、発音の自動採点はありません。<strong id="skill-progress">4技能の練習: 0 / 4 完了</strong></div>
+          <div class="practice-menu">
+            <button class="practice-tile phrase-tile" data-practice="idioms">
+              <span aria-hidden="true">🧩</span><strong>熟語・句動詞</strong><small>意味と例文をカードで学ぶ</small><b id="idiom-progress">0 / 30 覚えた</b>
+            </button>
+            <button class="practice-tile" data-practice="reading">
+              <span aria-hidden="true">📖</span><strong>リーディング</strong><small>短い英文を読んで問題に挑戦</small>
+            </button>
+            <button class="practice-tile" data-practice="listening">
+              <span aria-hidden="true">🎧</span><strong>リスニング</strong><small>英文音声を聞いて内容を理解</small>
+            </button>
+            <button class="practice-tile" data-practice="writing">
+              <span aria-hidden="true">✍️</span><strong>ライティング</strong><small>メール・意見文を書いて見直す</small>
+            </button>
+            <button class="practice-tile" data-practice="speaking">
+              <span aria-hidden="true">🗣️</span><strong>面接スピーキング</strong><small>音読・質問応答を声に出して練習</small>
+            </button>
+          </div>
+        </section>
+
+        <section class="view" id="idioms-view" aria-labelledby="idioms-title">
+          <button class="back-button" data-back="practice-view">← 試験対策</button>
+          <div class="page-heading">
+            <p class="eyebrow">PHRASES & PHRASAL VERBS</p><h1 id="idioms-title">熟語・句動詞</h1>
+            <p id="idiom-position">1 / 30</p>
+          </div>
+          <button class="flashcard phrase-card" id="idiom-card" aria-label="熟語カードをめくる">
+            <span class="card-category" id="idiom-category">句動詞</span>
+            <span class="word-english" id="idiom-english"></span>
+            <span class="card-divider"></span>
+            <span class="word-meaning" id="idiom-meaning"></span>
+            <span class="phrase-example" id="idiom-example"></span>
+            <span class="card-hint" id="idiom-hint">タップして意味を確認</span>
+          </button>
+          <div class="card-controls">
+            <button class="round-button" id="previous-idiom" aria-label="前の熟語">←</button>
+            <button class="round-button" id="next-idiom" aria-label="次の熟語">→</button>
+          </div>
+          <button class="learned-button" id="mark-idiom-learned">✓　覚えた！</button>
+          <p class="micro-copy">覚えた熟語はこの端末に保存されます。</p>
+        </section>
+
+        <section class="view" id="skill-view" aria-labelledby="skill-title">
+          <button class="back-button" data-back="practice-view">← 試験対策</button>
+          <div id="skill-content"></div>
+        </section>
+
+        <section class="view" id="words-view" aria-labelledby="words-title">
+          <div class="page-heading">
+            <p class="eyebrow">WORD CARDS</p><h1 id="words-title">単語カード</h1>
+            <p>英検3級レベルの125語。カードをめくって意味を確認。</p>
+          </div>
+          <div class="word-toolbar">
+            <span id="word-position">1 / 125</span>
+            <span class="word-progress"><span id="word-progress-fill"></span></span>
+            <span id="word-learned-count">0個習得</span>
+          </div>
+          <button class="flashcard" id="flashcard" aria-label="単語カードをめくる">
+            <span class="card-category" id="word-category">基本の動詞</span>
+            <span class="word-english" id="word-english">be</span>
+            <span class="word-reading" id="word-reading">ビー</span>
+            <span class="card-divider"></span>
+            <span class="word-meaning" id="word-meaning">〜です、〜にいます</span>
+            <span class="card-hint" id="card-hint">タップして意味を確認</span>
+          </button>
+          <div class="card-controls">
+            <button class="round-button" id="previous-word" aria-label="前の単語">←</button>
+            <button class="speak-button" id="speak-word"><span aria-hidden="true">🔊</span> 発音を聞く</button>
+            <button class="round-button" id="next-word" aria-label="次の単語">→</button>
+          </div>
+          <button class="learned-button" id="mark-learned">✓　覚えた！</button>
+          <p class="micro-copy">覚えた単語は、学習の記録に保存されます。</p>
+        </section>
+
+        <section class="view" id="progress-view" aria-labelledby="progress-title">
+          <div class="page-heading">
+            <p class="eyebrow">KEEP IT UP</p><h1 id="progress-title">学習の記録</h1>
+            <p>続けた分だけ、ちゃんと力になります。</p>
+          </div>
+          <div class="record-hero">
+            <span aria-hidden="true">🌷</span><div><strong id="progress-encouragement">今日から始めましょう！</strong><small>あなたのペースで大丈夫。</small></div>
+          </div>
+          <div class="record-grid">
+            <div class="record-card"><span>📚</span><strong id="record-lessons">0</strong><small>レッスン完了</small></div>
+            <div class="record-card"><span>💡</span><strong id="record-words">0</strong><small>覚えた単語</small></div>
+            <div class="record-card"><span>🔥</span><strong id="record-streak">0日</strong><small>連続学習</small></div>
+          </div>
+          <div class="completed-panel">
+            <h2>レッスンの進み具合</h2>
+            <div id="progress-lessons"></div>
+          </div>
+          <p class="privacy-note">学習記録はこの端末に保存されます。</p>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="メインメニュー">
+        <button class="nav-item active" data-view="home-view"><span aria-hidden="true">⌂</span><small>ホーム</small></button>
+        <button class="nav-item" data-view="learn-view"><span aria-hidden="true">▤</span><small>レッスン</small></button>
+        <button class="nav-item" data-view="words-view"><span aria-hidden="true">◈</span><small>単語</small></button>
+        <button class="nav-item" data-view="practice-view"><span aria-hidden="true">✦</span><small>試験対策</small></button>
+        <button class="nav-item" data-view="progress-view"><span aria-hidden="true">◷</span><small>記録</small></button>
+      </nav>
+    </div>
+    <script src="./src/app.js"></script>
+  </body>
+</html>
