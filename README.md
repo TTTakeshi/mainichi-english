@@ -25,11 +25,15 @@ python -m http.server 8000
 
 ローカル起動、iPhoneへの追加方法、学習記録とオフライン利用については[利用ガイド](docs/usage.md)を参照してください。
 
+## 1枚で分かる取扱説明書
+
+![まいにちEnglishの使い方ガイド](docs/quick-guide.svg)
+
 ## プロジェクト構成
 
 ```text
 assets/       PWAマニフェストとアイコン
-docs/         利用ガイド
+docs/         利用ガイドと1枚ガイド
 src/          アプリのJavaScriptとCSS
 index.html    アプリのエントリーポイント
 sw.js         ルートスコープのService Worker

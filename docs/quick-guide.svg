@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1273" viewBox="0 0 900 1273" role="img" aria-labelledby="title description">
+  <title id="title">まいにちEnglish 1枚で分かる使い方</title>
+  <desc id="description">アプリの起動方法、メニュー、学習の進め方、学習記録とオフライン利用の案内。</desc>
+  <rect width="900" height="1273" fill="#f5f7f2"/>
+
+  <rect x="0" y="0" width="900" height="196" fill="#246d53"/>
+  <circle cx="792" cy="58" r="72" fill="#ffffff" opacity=".08"/>
+  <circle cx="842" cy="150" r="42" fill="#f4cb76" opacity=".9"/>
+  <text x="58" y="55" fill="#d9eee1" font-family="sans-serif" font-size="17" font-weight="700" letter-spacing="2">まいにち ENGLISH  /  QUICK GUIDE</text>
+  <text x="58" y="112" fill="#ffffff" font-family="sans-serif" font-size="39" font-weight="700">1枚で分かる使い方</text>
+  <text x="58" y="153" fill="#e1f0e5" font-family="sans-serif" font-size="19">英検3級を目指して、1日10分。自分のペースで学ぼう。</text>
+
+  <rect x="42" y="218" width="816" height="190" rx="22" fill="#ffffff"/>
+  <circle cx="82" cy="261" r="22" fill="#e7f2e9"/>
+  <text x="82" y="269" text-anchor="middle" fill="#277c61" font-family="sans-serif" font-size="21" font-weight="700">1</text>
+  <text x="119" y="268" fill="#23332d" font-family="sans-serif" font-size="23" font-weight="700">まずはアプリを開こう</text>
+  <text x="73" y="309" fill="#53645a" font-family="sans-serif" font-size="17">パソコンではプロジェクトのフォルダーでサーバーを起動。</text>
+  <rect x="73" y="326" width="470" height="46" rx="10" fill="#f2f6f1"/>
+  <text x="91" y="356" fill="#27674f" font-family="monospace" font-size="17">python -m http.server 8000</text>
+  <text x="566" y="346" fill="#53645a" font-family="sans-serif" font-size="16">ブラウザーで開く</text>
+  <text x="566" y="373" fill="#277c61" font-family="sans-serif" font-size="18" font-weight="700">http://localhost:8000</text>
+  <text x="73" y="394" fill="#839087" font-family="sans-serif" font-size="14">iPhoneで使うときは、Safariで公開URLを開き「共有」→「ホーム画面に追加」。</text>
+
+  <rect x="42" y="428" width="816" height="284" rx="22" fill="#ffffff"/>
+  <circle cx="82" cy="471" r="22" fill="#f3eddf"/>
+  <text x="82" y="479" text-anchor="middle" fill="#9a7134" font-family="sans-serif" font-size="21" font-weight="700">2</text>
+  <text x="119" y="478" fill="#23332d" font-family="sans-serif" font-size="23" font-weight="700">下のメニューから学びたい内容を選ぶ</text>
+
+  <rect x="73" y="503" width="356" height="73" rx="14" fill="#f7f8f4"/>
+  <text x="94" y="534" fill="#347d62" font-family="sans-serif" font-size="18" font-weight="700">⌂  ホーム</text>
+  <text x="94" y="558" fill="#687a70" font-family="sans-serif" font-size="15">今日の学習と全体の進み具合</text>
+  <rect x="447" y="503" width="380" height="73" rx="14" fill="#f7f8f4"/>
+  <text x="468" y="534" fill="#347d62" font-family="sans-serif" font-size="18" font-weight="700">▤  レッスン</text>
+  <text x="468" y="558" fill="#687a70" font-family="sans-serif" font-size="15">中学英文法を基礎から21レッスン</text>
+
+  <rect x="73" y="590" width="356" height="73" rx="14" fill="#f7f8f4"/>
+  <text x="94" y="621" fill="#347d62" font-family="sans-serif" font-size="18" font-weight="700">◈  単語</text>
+  <text x="94" y="645" fill="#687a70" font-family="sans-serif" font-size="15">125語のカード・発音読み上げ</text>
+  <rect x="447" y="590" width="380" height="73" rx="14" fill="#f7f8f4"/>
+  <text x="468" y="621" fill="#347d62" font-family="sans-serif" font-size="18" font-weight="700">✦  試験対策</text>
+  <text x="468" y="645" fill="#687a70" font-family="sans-serif" font-size="15">熟語と読む・聞く・書く・話す練習</text>
+
+  <rect x="73" y="677" width="754" height="18" rx="9" fill="#e8f2e9"/>
+  <text x="94" y="692" fill="#347d62" font-family="sans-serif" font-size="14" font-weight="700">◷  記録</text>
+  <text x="173" y="692" fill="#687a70" font-family="sans-serif" font-size="14">完了レッスン・覚えた単語・連続学習日数を確認</text>
+
+  <rect x="42" y="732" width="816" height="212" rx="22" fill="#ffffff"/>
+  <circle cx="82" cy="775" r="22" fill="#f0ebf9"/>
+  <text x="82" y="783" text-anchor="middle" fill="#735ca0" font-family="sans-serif" font-size="21" font-weight="700">3</text>
+  <text x="119" y="782" fill="#23332d" font-family="sans-serif" font-size="23" font-weight="700">カードを使って、ひとつずつ進めよう</text>
+  <line x1="140" y1="842" x2="755" y2="842" stroke="#dce8dd" stroke-width="4"/>
+  <circle cx="156" cy="842" r="22" fill="#e7f2e9"/>
+  <text x="156" y="849" text-anchor="middle" fill="#277c61" font-family="sans-serif" font-size="17" font-weight="700">1</text>
+  <circle cx="354" cy="842" r="22" fill="#e7f2e9"/>
+  <text x="354" y="849" text-anchor="middle" fill="#277c61" font-family="sans-serif" font-size="17" font-weight="700">2</text>
+  <circle cx="552" cy="842" r="22" fill="#e7f2e9"/>
+  <text x="552" y="849" text-anchor="middle" fill="#277c61" font-family="sans-serif" font-size="17" font-weight="700">3</text>
+  <circle cx="750" cy="842" r="22" fill="#e7f2e9"/>
+  <text x="750" y="849" text-anchor="middle" fill="#277c61" font-family="sans-serif" font-size="17" font-weight="700">4</text>
+  <text x="156" y="886" text-anchor="middle" fill="#23332d" font-family="sans-serif" font-size="16" font-weight="700">学ぶ</text>
+  <text x="156" y="910" text-anchor="middle" fill="#687a70" font-family="sans-serif" font-size="14">解説・例文を読む</text>
+  <text x="354" y="886" text-anchor="middle" fill="#23332d" font-family="sans-serif" font-size="16" font-weight="700">試す</text>
+  <text x="354" y="910" text-anchor="middle" fill="#687a70" font-family="sans-serif" font-size="14">チェック問題に回答</text>
+  <text x="552" y="886" text-anchor="middle" fill="#23332d" font-family="sans-serif" font-size="16" font-weight="700">復習する</text>
+  <text x="552" y="910" text-anchor="middle" fill="#687a70" font-family="sans-serif" font-size="14">単語はタップで意味を見る</text>
+  <text x="750" y="886" text-anchor="middle" fill="#23332d" font-family="sans-serif" font-size="16" font-weight="700">記録する</text>
+  <text x="750" y="910" text-anchor="middle" fill="#687a70" font-family="sans-serif" font-size="14">「覚えた！」で保存</text>
+
+  <rect x="42" y="964" width="816" height="150" rx="22" fill="#e8f2e9"/>
+  <text x="73" y="1005" fill="#23332d" font-family="sans-serif" font-size="22" font-weight="700">試験対策では4技能＋熟語に挑戦</text>
+  <text x="73" y="1042" fill="#347d62" font-family="sans-serif" font-size="18" font-weight="700">読む  /  聞く  /  書く  /  話す</text>
+  <text x="73" y="1073" fill="#53645a" font-family="sans-serif" font-size="16">リスニングの読み上げはブラウザー機能を使います。</text>
+  <text x="73" y="1098" fill="#53645a" font-family="sans-serif" font-size="16">回答は自分で確認。スピーキングの録音・発音の自動採点はありません。</text>
+
+  <rect x="42" y="1134" width="816" height="101" rx="22" fill="#ffffff"/>
+  <text x="73" y="1171" fill="#23332d" font-family="sans-serif" font-size="18" font-weight="700">記録とオフライン利用について</text>
+  <text x="73" y="1200" fill="#687a70" font-family="sans-serif" font-size="15">学習記録・下書きはこの端末のブラウザーに保存され、サーバーには送信されません。</text>
+  <text x="73" y="1224" fill="#687a70" font-family="sans-serif" font-size="15">HTTPSまたはlocalhostで一度開くと、アプリをオフラインでも利用できます。</text>
+
+  <text x="450" y="1260" text-anchor="middle" fill="#839087" font-family="sans-serif" font-size="13">まいにちEnglish  •  できるところから、毎日少しずつ。</text>
+</svg>
