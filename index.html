@@ -27,25 +27,20 @@
         <section class="view active" id="home-view" aria-labelledby="welcome-title">
           <div class="welcome-card">
             <div class="welcome-copy">
-              <p class="eyebrow">YOUR ENGLISH JOURNEY</p>
-              <h1 id="welcome-title">英語を、もう一度。<br /><span>ここから一緒に。</span></h1>
-              <p class="welcome-description">英検3級合格を目指して、1日10分。<br />自分のペースで大丈夫です。</p>
+              <p class="eyebrow">YOUR 5-MINUTE MISSION</p>
+              <h1 id="welcome-title">英語がわかるって、<br /><span>ちょっとうれしい。</span></h1>
+              <p class="welcome-description">英検3級に向けて、1日5分。<br />できることをひとつずつ。</p>
             </div>
             <div class="welcome-art" aria-hidden="true">
               <div class="sun"></div><div class="book book-back"></div><div class="book book-front">ABC</div>
               <span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✦</span>
             </div>
+            <button class="daily-card daily-card-hero" id="continue-learning">
+              <span class="daily-icon" id="daily-number" aria-hidden="true">01</span>
+              <span class="daily-copy"><small>今日のミッション · 約5分</small><strong id="daily-title">Lesson 1　be動詞</strong><small id="daily-subtitle">基本の「〜です」を学ぼう</small></span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
           </div>
-
-          <div class="section-heading">
-            <div><p class="eyebrow">TODAY'S PLAN</p><h2>今日の学習</h2></div>
-            <span class="time-chip">約10分</span>
-          </div>
-          <button class="daily-card" id="continue-learning">
-            <span class="daily-icon" aria-hidden="true">✏️</span>
-            <span class="daily-copy"><strong id="daily-title">Lesson 1　be動詞</strong><small id="daily-subtitle">基本の「〜です」を学ぼう</small></span>
-            <span class="arrow" aria-hidden="true">→</span>
-          </button>
 
           <div class="section-heading compact-heading">
             <div><p class="eyebrow">START HERE</p><h2>学習メニュー</h2></div>
@@ -77,6 +72,12 @@
               <div><strong id="home-completed">0</strong><span>レッスン完了</span></div>
               <div><strong id="home-words">0</strong><span>覚えた単語</span></div>
               <div><strong id="home-days">0</strong><span>連続学習日</span></div>
+            </div>
+            <div class="home-learning-progress">
+              <div><span>文法レッスン</span><strong id="home-progress-label">0 / 21</strong></div>
+              <div class="home-progress-track" role="progressbar" aria-label="文法レッスンの進捗" aria-valuemin="0" aria-valuemax="21" aria-valuenow="0">
+                <span id="home-progress-fill"></span>
+              </div>
             </div>
           </div>
         </section>

@@ -882,6 +882,11 @@ function renderProgress() {
   document.getElementById("home-completed").textContent = count;
   document.getElementById("home-words").textContent = learned;
   document.getElementById("home-days").textContent = progress.streak;
+  document.getElementById("home-progress-label").textContent = `${count} / ${lessons.length}`;
+  document.getElementById("home-progress-fill").style.width = `${count / lessons.length * 100}%`;
+  const homeProgress = document.querySelector(".home-progress-track");
+  homeProgress.setAttribute("aria-valuemax", String(lessons.length));
+  homeProgress.setAttribute("aria-valuenow", String(count));
   document.getElementById("record-lessons").textContent = count;
   document.getElementById("record-words").textContent = learned;
   document.getElementById("record-streak").textContent = `${progress.streak}日`;
@@ -899,6 +904,7 @@ function renderAll() {
   renderProgress();
   const nextLesson = lessons.findIndex((_, index) => !progress.completed.includes(index));
   const index = nextLesson === -1 ? 0 : nextLesson;
+  document.getElementById("daily-number").textContent = String(index + 1).padStart(2, "0");
   document.getElementById("daily-title").textContent = `Lesson ${index + 1}　${lessons[index].title}`;
   document.getElementById("daily-subtitle").textContent = nextLesson === -1 ? "もう一度復習してみましょう" : lessons[index].subtitle;
 }

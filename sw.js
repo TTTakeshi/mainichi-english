@@ -1,8 +1,12 @@
-const CACHE_NAME = "mainichi-english-v6";
+const CACHE_NAME = "mainichi-english-v10";
 const APP_FILES = ["./", "./index.html", "./src/styles.css", "./src/app.js", "./assets/manifest.json", "./assets/icon.svg", "./assets/icon-192.png", "./assets/icon-512.png", "./assets/apple-touch-icon.png"];
 
 self.addEventListener("install", event => {
-  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));
+  event.waitUntil(caches.open(CACHE_NAME).then(cache => Promise.all(APP_FILES.map(async file => {
+    const response = await fetch(new Request(file, { cache: "reload" }));
+    if (!response.ok) throw new Error(`Failed to cache ${file}: ${response.status}`);
+    await cache.put(file, response);
+  }))));
   self.skipWaiting();
 });
 

@@ -114,6 +114,195 @@ main { padding: 6px 20px 24px; }
 .skill-feedback { min-height: 22px; color: #31815b; font-size: 11px; font-weight: 700; margin-top: 10px; }
 .writing-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 4px 0 12px; }
 .scene-art { white-space: pre-line; text-align: center; font-size: 26px; letter-spacing: 3px; line-height: 1.5; margin-top: 8px; }
+
+/* A calmer, more focused learning dashboard */
+:root {
+  color: #23352c;
+  background: #f0f3ed;
+  --green: #237456;
+  --green-dark: #1c6047;
+  --muted: #78877e;
+  --line: #e7ece5;
+  --paper: #fff;
+}
+
+body { background: #f0f3ed; }
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  background: #fbfcf9;
+  box-shadow: 0 16px 54px #253b2d12;
+}
+main { flex: 1; padding: 8px 20px 28px; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  height: 66px;
+  background: #fbfcf9eF;
+  backdrop-filter: blur(14px);
+}
+.brand { font-size: 15px; }
+.brand-mark { width: 32px; height: 32px; border-radius: 11px; background: var(--green); }
+.streak-pill { background: #fff1d9; color: #825c22; padding: 8px 13px; }
+
+.welcome-card {
+  min-height: 258px;
+  padding: 23px 18px 16px;
+  border: 1px solid #dfece0;
+  border-radius: 23px;
+  background:
+    radial-gradient(circle at 87% 22%, #f5d99288 0 39px, transparent 40px),
+    linear-gradient(135deg, #e6f2e8, #edf4e5);
+  display: grid;
+  grid-template-rows: 1fr auto;
+  align-items: stretch;
+  box-shadow: inset 0 1px #ffffffa6;
+}
+.welcome-copy { z-index: 1; align-self: start; }
+.welcome-card .eyebrow { color: #43856a; font-size: 9px; letter-spacing: 1.5px; }
+.welcome-card h1 {
+  max-width: 100%;
+  font-size: clamp(22px, 6vw, 29px);
+  line-height: 1.4;
+  letter-spacing: -.8px;
+}
+.welcome-card h1 span { color: #287656; }
+.welcome-description { color: #61766a; font-size: 11px; margin-top: 7px; }
+.welcome-art { right: 3px; bottom: 69px; opacity: .63; transform: scale(.88); transform-origin: bottom right; }
+.sun { background: #f0c86c; }
+.book-front { background: #fffdf6; border-left-color: #3e8966; }
+.daily-card-hero {
+  position: relative;
+  z-index: 2;
+  min-height: 66px;
+  padding: 10px 12px;
+  gap: 11px;
+  border: 1px solid #ffffffd9;
+  border-radius: 15px;
+  background: #ffffffed;
+  box-shadow: 0 5px 16px #2c543319;
+}
+.daily-card-hero .daily-icon {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  border-radius: 13px;
+  background: #e2f0e5;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+}
+.daily-card-hero .daily-copy { gap: 2px; }
+.daily-card-hero .daily-copy small:first-child { color: #4a896d; font-size: 9px; font-weight: 700; }
+.daily-card-hero .daily-copy strong { font-size: 12px; }
+.daily-card-hero .daily-copy small:last-child { font-size: 9px; }
+
+.section-heading, .progress-preview-top { margin: 24px 2px 12px; }
+.section-heading h2, .progress-preview h2 { font-size: 16px; }
+.section-heading .eyebrow, .progress-preview .eyebrow { font-size: 9px; }
+.compact-heading { margin-top: 25px; }
+.menu-grid { gap: 10px; }
+.menu-card {
+  min-height: 128px;
+  padding: 14px;
+  border-color: #e9eee7;
+  border-radius: 17px;
+  box-shadow: 0 3px 12px #20342605;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.menu-card:hover, .lesson-row:hover, .practice-tile:hover, .daily-card:hover {
+  transform: translateY(-2px);
+  border-color: #cadfd0;
+  box-shadow: 0 7px 18px #2034260d;
+}
+.menu-card:last-child {
+  min-height: 82px;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 39px 1fr 16px;
+  grid-template-rows: auto auto;
+  align-content: center;
+  align-items: center;
+  column-gap: 11px;
+}
+.menu-card:last-child .menu-icon { grid-row: 1 / span 2; margin: 0; }
+.menu-card:last-child strong { grid-column: 2; grid-row: 1; }
+.menu-card:last-child small { grid-column: 2; grid-row: 2; }
+.menu-card:last-child .menu-arrow { position: static; grid-column: 3; grid-row: 1 / span 2; }
+.menu-icon { width: 36px; height: 36px; margin-bottom: 10px; }
+.menu-card strong { font-size: 11px; }
+.menu-card small { font-size: 9px; }
+
+.progress-preview-top { margin-top: 25px; }
+.progress-stats {
+  padding: 15px 7px;
+  border-radius: 17px 17px 0 0;
+  border-bottom: 0;
+  box-shadow: 0 3px 12px #20342605;
+}
+.progress-stats strong { font-size: 22px; }
+.home-learning-progress {
+  padding: 0 14px 14px;
+  border: 1px solid #edf0ea;
+  border-top: 0;
+  border-radius: 0 0 17px 17px;
+  background: #fff;
+}
+.home-learning-progress > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  color: #7d8b83;
+  font-size: 9px;
+}
+.home-learning-progress strong { color: #4d8268; font-size: 9px; }
+.home-progress-track {
+  height: 6px;
+  overflow: hidden;
+  margin-top: 8px;
+  border-radius: 8px;
+  background: #edf1eb;
+}
+.home-progress-track span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #49a17a, #80bb83);
+  transition: width .35s ease;
+}
+
+.bottom-nav {
+  position: sticky;
+  bottom: 0;
+  background: #ffffffed;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 -5px 18px #263e2c07;
+}
+.nav-item { transition: color .16s ease, transform .16s ease; }
+.nav-item:active { transform: scale(.94); }
+.nav-item.active { color: #237456; }
+.level-banner, .record-hero { border: 1px solid #e0ece0; }
+.lesson-row, .practice-tile, .lesson-box, .quiz-box, .skill-panel, .completed-panel {
+  border-color: #e9eee7;
+  box-shadow: 0 3px 12px #20342605;
+}
+.lesson-row, .practice-tile, .daily-card, .menu-card, .quiz-option, .round-button, .learned-button, .lesson-next, .secondary-action {
+  transition: transform .16s ease, box-shadow .16s ease, background-color .16s ease, border-color .16s ease;
+}
+.lesson-row:active, .practice-tile:active, .daily-card:active, .menu-card:active { transform: scale(.99); }
+.quiz-option:not(:disabled):hover { border-color: #a9cbb4; background: #f6faf5; }
+.learned-button:hover, .lesson-next:not(:disabled):hover { background: var(--green-dark); }
+button { -webkit-tap-highlight-color: transparent; }
+
+@media (min-width: 600px) {
+  .app-shell { width: min(100%, 620px); }
+  main { padding-right: 28px; padding-left: 28px; }
+  .welcome-card { min-height: 274px; padding: 26px 22px 18px; }
+  .welcome-art { right: 8px; bottom: 72px; transform: scale(.98); }
+  .welcome-card h1 { font-size: 29px; }
+}
+
 @media (min-width: 600px) {
   body { padding: 18px 0; }.app-shell { min-height: calc(100dvh - 36px); border-radius: 26px; overflow: hidden; box-shadow: 0 12px 50px #263e2c12; }.bottom-nav { border-radius: 0 0 26px 26px; }
 }
