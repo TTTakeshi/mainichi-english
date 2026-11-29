@@ -12,11 +12,14 @@ python -m http.server 8000
 
 ## iPhoneで使う
 
-1. アプリをHTTPS対応のWebサーバーに配置します。
-2. iPhoneのSafariで公開URLを開きます。
-3. 共有メニューから「ホーム画面に追加」を選びます。
+このリポジトリでは、GitHub PagesへのデプロイをGitHub Actionsで行います。
 
-公開先の設定やアプリの公開作業は、このプロジェクトには含まれていません。
+1. リポジトリの **Settings → Pages** を開き、**Build and deployment** の **Source** を **GitHub Actions** に設定します。この設定にはリポジトリの管理者権限が必要です。
+2. `main`ブランチへのpushでデプロイが実行されます。設定後、必要なら **Actions** タブから「Deploy to GitHub Pages」ワークフローを再実行します。
+3. 公開URL `https://tttakeshi.github.io/mainichi-english/` をiPhoneのSafariで開きます。
+4. 共有メニューから「ホーム画面に追加」を選びます。
+
+公開設定とデプロイ状況は、GitHubリポジトリの **Settings → Pages** と **Actions** で確認できます。
 
 ## 学習記録とオフライン利用
 
